@@ -7,10 +7,7 @@ See [GitHub help](https://help.github.com/articles/fork-a-repo/) for more detail
 ## 2. Setup your development environment
 
 ### 2.1 Install dependencies
- * CMake 2.8 or newer
- * OpenCL SDK
- * OpenCV 3 SDK (optional)
- * ROCm dependencies: rocm-cmake, MIOpenGEMM, MIOpen (optional)
+Use Install instructions from the [MIVisionX](https://gpuopen-professionalcompute-libraries.github.io/MIVisionX/#prerequisites)
 
 ### 2.2 Setup local copy of your personal repository
 
