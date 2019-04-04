@@ -5,4 +5,4 @@ See **[development workflow](https://github.com/GPUOpen-ProfessionalCompute-Libr
 
 ## Neural Net Layers
 
-See **[Adding Custom Neural Net Layers to MIVisionX](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/Adding-Custom-Neural-Net-Layers-to-MIVisionX)**
+See **[Adding Custom Neural Net Layers to MIVisionX](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/Adding-Custom-Neural-Net-Layers-to-MIVisionX)** to add new or custom functions to the neural net flow in MIVisionX. 
