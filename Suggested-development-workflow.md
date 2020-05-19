@@ -1,6 +1,6 @@
 ## 1. Fork your own copy of [MIVisionX](http://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX) to your account
 
-Public can access your repository from `http://github.com/USER/MIVisionX` where `USER` is your GitHub username.
+Public can access your repository from `http://github.com/USER-NAME/MIVisionX` where `USER-NAME` is your GitHub username.
 
 See [GitHub help](https://help.github.com/articles/fork-a-repo/) for more details.
 
@@ -12,17 +12,13 @@ Use Install instructions from the [MIVisionX](https://gpuopen-professionalcomput
 ### 2.2 Setup local copy of your personal repository
 
     % cd ~/work
-    % git clone --recursive http://github.com/USER/MIVisionX
+    % git clone http://github.com/USER-NAME/MIVisionX
     % cd MIVisionX
     % git branch -m master-personal
-    % git remote add amd http://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX
+    % git remote add AMD http://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX
     % git fetch --all
-    % git checkout -b master --track amd/master
-    % git checkout -b develop --track amd/develop
+    % git checkout -b master --track AMD/master
     % git pull
-    % git submodule init
-    % git submodule update
-
 ### 2.3 Make sure you can build
 
     % cd ~/work
@@ -38,9 +34,8 @@ Use Install instructions from the [MIVisionX](https://gpuopen-professionalcomput
 ### 3.1 Sync personal repository and create a new branch before making any local changes
 
     % cd ~/work/MIVisionX
-    % git checkout develop
+    % git checkout master
     % git pull
-    % git submodule update
     % git checkout -b your-name-initials/new-branch-name
 
 Pick a meaningful name for the new branch, for example, _user/test_examples_
@@ -72,8 +67,8 @@ Now, just build and unit test
 
 ### 3.4 Create a pull request to [GPUOpen-ProfessionalCompute-Libraries/MIVisionX](http://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX)
  * select _base fork_ as **GPUOpen-ProfessionalCompute-Libraries/MIVisionX**
- * select _base branch_ as **develop**
- * select _head fork_ as **USER/MIVisionX**
+ * select _base branch_ as **master**
+ * select _head fork_ as **USER-NAME/MIVisionX**
  * select _compare branch_ as **your-name-initials/new-branch-name**
  * type in the title and comment
  * scroll down and review all code change once more
