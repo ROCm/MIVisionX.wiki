@@ -7,7 +7,7 @@ See **[development workflow](https://github.com/GPUOpen-ProfessionalCompute-Libr
 ## Build Instructions
 
 * [Windows]()
-* [Linux - Ubuntu/CentOS]()
+* [Linux]()
 * [macOS]()
 
 ## Neural Net Layers
