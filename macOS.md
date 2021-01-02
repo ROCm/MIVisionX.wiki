@@ -34,7 +34,7 @@ cmake ../MIVisionX
 make
 ```
 
-## Build MIVisionX with display
+## Prerequisites for MIVisionX with display
 
 * Install OpenCV 3
 
@@ -42,15 +42,30 @@ make
 brew install opencv@3
 ```
 
-* Export OpenCV in your PATH 
+* Export OpenCV in your PATH - OpenCV Extension & RunVX Display
 
 ```
 brew info opencv@3
 ```
 
+* Export OpenSSL in your PATH - RunVX 
+
+```
+brew info openssl
+```
+
+## Verify Installation
+
+<p align="center"><img width="60%" src="https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/raw/master/samples/images/canny_image.PNG" /></p>
+
+```
+./bin/runvx ../MIVisionX/samples/gdf/canny.gdf
+```
+
 ## Tested Configurations
 
 * macOS
-    + Big Sur V 11.1
-* Homebrew V 2.7.1
-* CMake V 3.19.2
+    + Big Sur V-11.1
+* Homebrew V-2.7.1
+* CMake V-3.19.2
+* OpenCV V-3.4.12
