@@ -6,10 +6,10 @@ See **[development workflow](https://github.com/GPUOpen-ProfessionalCompute-Libr
 
 ## Build Instructions
 
-* [Windows]()
-* [Linux]()
+* [Windows](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/Windows)
+* [Linux](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/Linux)
 * [macOS](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/macOS)
 
 ## Neural Net Layers
 
-See **[Adding Custom Neural Net Layers to MIVisionX](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/Adding-Custom-Neural-Net-Layers-to-MIVisionX)** to add new or custom functions to the neural net flow in MIVisionX. 
+See **[Adding Custom Neural Net Layers to MIVisionX](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/Add-Custom-NN-Layers-to-MIVisionX)** to add new or custom functions to the neural net flow in MIVisionX. 
