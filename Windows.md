@@ -1,6 +1,6 @@
 # Windows Build Instructions
 
-## Requirements 
+## Prerequisites 
 
 * Windows 10
 * Windows SDK
@@ -15,7 +15,7 @@
 
 #### Using `Visual Studio`
 
-* Install [Windows Prerequisites](#windows)
+* Install Windows Prerequisites
 * Use `MIVisionX.sln` to build for x64 platform
 
   **NOTE:** `vx_nn` is not supported on `Windows` in this release
