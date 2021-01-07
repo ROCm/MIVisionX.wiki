@@ -1,5 +1,26 @@
 # Linux Build Instructions
 
+## Identify Linux Components
+
+* Linux Version Info
+  + Ubuntu
+  ```
+  cat /etc/lsb-release && uname -a
+  ```
+  + CentOS
+  ```
+  cat /etc/os-release && uname -a
+  ```
+* Linux CPU & GPU Info
+  + Ubuntu
+  ```
+  cat /proc/cpuinfo && lspci  -v -s  $(lspci | grep ' VGA ' | cut -d" " -f 1)
+  ```
+  + CentOS
+  ```
+  cat /proc/cpuinfo && /sbin/lsmod | grep gpu
+  ```
+
 ## Prerequisites
 
 * Linux distribution
