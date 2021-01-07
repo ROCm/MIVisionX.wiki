@@ -1,5 +1,19 @@
 # macOS Build Instructions
 
+## Identify macOS components 
+
+* macOS version
+
+```
+system_profiler SPSoftwareDataType && sw_vers && uname -a
+```
+
+* macOS CPU & GPU info
+
+```
+system_profiler SPDisplaysDataType && system_profiler SPHardwareDataType
+```
+
 
 ## MIVisionX for macOS
 
