@@ -65,19 +65,23 @@
 
 ### Using `MIVisionX-setup.py`
 
+* [ROCm supported hardware](https://github.com/RadeonOpenCompute/ROCm#hardware-and-software-support)
 * Install [ROCm](https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation-Guide.html)
 * Use the below commands to set up and build MIVisionX
-
+  
+  + Clone MIVisionX
   ``` 
   git clone https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX.git
   cd MIVisionX
   ```
 
+  + Run Setup
   ``` 
   python MIVisionX-setup.py
   ```
-
-  **Note:** use `--installer yum` for **CentOS**
+  **Note:** 
+    - use `--installer yum` for **CentOS**
+    - This script only needs to be executed **once**
 
   ``` 
   mkdir build
