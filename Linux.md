@@ -2,21 +2,26 @@
 
 ## Identify Linux Components
 
-* Linux Version Info
-  + Ubuntu
+* Linux **Version** Info
+
+  + **Ubuntu**
   ```
   cat /etc/lsb-release && uname -a
   ```
-  + CentOS
+
+  + **CentOS**
   ```
   cat /etc/os-release && uname -a
   ```
-* Linux CPU & GPU Info
-  + Ubuntu
+
+* Linux **CPU** & **GPU** Info
+
+  + **Ubuntu**
   ```
   cat /proc/cpuinfo && lspci  -v -s  $(lspci | grep ' VGA ' | cut -d" " -f 1)
   ```
-  + CentOS
+
+  + **CentOS**
   ```
   cat /proc/cpuinfo && /sbin/lsmod | grep gpu
   ```
@@ -75,6 +80,7 @@
   cd MIVisionX
   ```
 
+
   + Run Setup
   ``` 
   python MIVisionX-setup.py
@@ -83,6 +89,7 @@
     - use `--installer yum` for **CentOS**
     - This script only needs to be executed **once**
 
+
   ``` 
   mkdir build
   cd build
@@ -90,7 +97,7 @@
   make -j8
   sudo make install
   ```
-  **Note:** vx_winml is not supported on Linux
+  **Note:** **vx_winml** is not supported on Linux
 
 ## Verify the Installation
 
@@ -99,6 +106,7 @@
   + libraries into `/opt/rocm/mivisionx/lib`
   + OpenVX and OpenVX module header files into `/opt/rocm/mivisionx/include`
   + Apps, Samples, Documents, Model Compiler, and Toolkit are placed into `/opt/rocm/mivisionx`
+
 * Run the below sample to verify the installation
 
   **Canny Edge Detection**
