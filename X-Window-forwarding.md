@@ -61,3 +61,42 @@ xclock
 xclock
 ```
 
+## X Window Forwarding with Dockers
+
+### Steps to Launch Port Forwarding
+
+* **Step 1** - Launch Docker on a remote server - `ssh-port-forward-enabled` in the Terminal 1
+ 
+```
+sudo docker run -it --device=/dev/kfd --device=/dev/dri --cap-add=SYS_RAWIO --device=/dev/mem --group-add video --network host --env DISPLAY=unix$DISPLAY --privileged --volume $XAUTH:/root/.Xauthority --volume /tmp/.X11-unix/:/tmp/.X11-unix kiritigowda/ubuntu-18.04:ssh-port-forward-enabled
+```
+ 
+* **Step 2** - Start ssh service in Terminal 1 **within** the launched Docker
+    
+```
+sudo service ssh start
+```
+ 
+* **Step 3** - Connect to the remote server with Terminal 2 with `-X` option
+ 
+* **Step 4** - Login to the Docker launched on the remote server on Terminal 2
+
+```
+ssh -X root@localhost -p 23
+```
+  **NOTE:** password - `root`
+ 
+* **Step 5** - Test X-11 port forwarding 
+
+``` 
+export PATH=$PATH:/opt/rocm/mivisionx/bin
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/rocm/mivisionx/lib
+runvx /opt/rocm/mivisionx/samples/gdf/canny.gdf
+```
+ 
+* **Step 6** - Check for ROCm version
+ 
+```
+dpkg -l | grep rocm
+```
+
