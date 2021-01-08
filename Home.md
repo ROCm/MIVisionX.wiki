@@ -12,19 +12,19 @@ MIVisionX toolkit is a set of comprehensive computer vision and machine intellig
 
 ### MIVisionX Neural Networks
 
-* How do I add **custom neural network layers** into MIVisionX ?
+* How do I add **custom neural network layers** into MIVisionX?
 
   See [Adding Custom Neural Net Layers to MIVisionX](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/Add-Custom-NN-Layers-to-MIVisionX) for more detailed information
 
 ### MIVisionX for AMD mobile and embedded processors [APUs]
 
-* How can I build MIVisionX For AMD APUs and run Computer Vision or ML Inference?
+* How can I build **MIVisionX For AMD APUs** and run Computer Vision or ML Inference?
 
   See [Computer Vision and ML Inference on APU](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/MIVisionX-on-AMD-APUs#computer-vision-and-ml-inference-on-apu) with MIVisionX for detailed information
 
 ### X Window forwarding
 
-* How do I look at MIVisionX GUIs on a remote machine?
+* How do I look at **MIVisionX GUIs** on a remote machine?
 
   See [Securely run graphical applications remotely](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/X-Window-forwarding#securely-run-graphical-applications-remotely) with MIVisionX for detailed information
 
