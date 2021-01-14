@@ -10,7 +10,11 @@ For X forwarding in SSH to work, your personal computer must be running an X ser
 
 ### Linux
 
-Most Linux distributions have the X server installed, but if your personal computer is running Windows or macOS, you will most likely need to install and run an X server application.
+Most Linux distributions have the X server installed, but if your personal computer is running Windows or macOS, you will most likely need to install and run an X server application. If OpenSSH not installed on your system, use below command to install
+
+```
+sudo apt install opens-server
+```
 
 ### Windows
 
