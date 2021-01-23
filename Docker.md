@@ -96,3 +96,26 @@ docker push --help
 ## MIVisionX Dockers
 
 Use [pre-built dockers from MIVisionX](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX#docker)
+
+## Camera with docker
+
+````
+sudo docker run -it 
+-v /home/:/root/hostDrive/ 
+-v /dev/video0:/dev/video0 
+-v /tmp/.X11-unix:/tmp/.X11-unix 
+--volume="$HOME/.Xauthority:/root/.Xauthority:rw" 
+-e "PACKAGES=ffmpeg" 
+-e DISPLAY=$DISPLAY  
+-e DISPLAY  
+--device=/dev/kfd 
+--device=/dev/dri 
+--device=/dev/mem 
+--device /dev/video0 
+--device /dev/snd 
+--cap-add=SYS_RAWIO 
+--group-add video 
+--network host 
+--env="DISPLAY" 
+kiritigowda/ubuntu-18.04:mivisionx
+````
