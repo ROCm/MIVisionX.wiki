@@ -119,3 +119,118 @@ sudo docker run -it
 --env="DISPLAY" 
 kiritigowda/ubuntu-18.04:mivisionx
 ````
+
+## Secure Work Space with Docker
+
+### Step 1 - Creating a Docker without `ROOT` access
+
+* Sample Docker Creation File - `ubuntu18.dockerfile`
+```
+FROM ubuntu:18.04
+
+RUN apt-get update -y && apt-get install -y sudo
+RUN useradd -m docker && echo "docker:docker" | chpasswd && adduser docker sudo
+
+USER docker
+CMD /bin/bash
+```
+* Create the Docker on the local machine
+
+```
+sudo docker build -f ubuntu18.dockerfile -t ubuntu18 .
+```
+**LOG**
+```
+Sending build context to Docker daemon  2.048kB
+Step 1/5 : FROM ubuntu:18.04
+ ---> c090eaba6b94
+Step 2/5 : RUN apt-get update -y && apt-get install -y sudo
+ ---> Using cache
+ ---> 87f007e94c43
+Step 3/5 : RUN useradd -m docker && echo "docker:docker" | chpasswd && adduser docker sudo
+ ---> Using cache
+ ---> a60979c76100
+Step 4/5 : USER docker
+ ---> Using cache
+ ---> 881368b8111c
+Step 5/5 : CMD /bin/bash
+ ---> Using cache
+ ---> 57114670a637
+Successfully built 57114670a637
+Successfully tagged ubuntu18:latest
+```
+
+* Check for the successful creation
+
+```
+sudo docker images
+```
+**LOG**
+```
+REPOSITORY                 TAG                 IMAGE ID            CREATED             SIZE
+ubuntu18                   latest              57114670a637        2 minutes ago       101MB
+```
+
+### Step 2 - Log in to the Ubuntu18 container
+
+```
+sudo docker run -it --device=/dev/kfd --device=/dev/dri --cap-add=SYS_RAWIO --device=/dev/mem --group-add video --network host --env DISPLAY=unix$DISPLAY --privileged --volume $XAUTH:/root/.Xauthority --volume /tmp/.X11-unix/:/tmp/.X11-unix ubuntu18:latest
+```
+
+**Note:** logged in to the docker as user:`docker` password:`docker`
+
+### Step 3 - Create a secret user with a strong password and `sudo` access
+
+```
+sudo adduser USERNAME
+sudo usermod -aG sudo USERNAME
+```
+
+### Step 4: Log in as the new user
+
+```
+su simon
+```
+
+### Step 5 - Install software to `Setup Your Encrypted Private Directory` with [ecryptfs-utils](https://help.ubuntu.com/community/EncryptedPrivateDirectory) & Create a `private directory`
+
+```
+sudo apt-get install ecryptfs-utils 
+```
+
+```
+cd && ecryptfs-setup-private 
+```
+
+**LOG**
+```
+Enter your login passphrase [simon]: 
+Enter your mount passphrase [leave blank to generate one]: 
+
+************************************************************************
+YOU SHOULD RECORD YOUR MOUNT PASSPHRASE AND STORE IT IN A SAFE LOCATION.
+  ecryptfs-unwrap-passphrase ~/.ecryptfs/wrapped-passphrase
+THIS WILL BE REQUIRED IF YOU NEED TO RECOVER YOUR DATA AT A LATER TIME.
+************************************************************************
+
+
+Done configuring.
+
+Testing mount/write/umount/read...
+Inserted auth tok with sig [29ff2493ee291577] into the user session keyring
+Inserted auth tok with sig [a40134a4923e7779] into the user session keyring
+Inserted auth tok with sig [29ff2493ee291577] into the user session keyring
+Inserted auth tok with sig [a40134a4923e7779] into the user session keyring
+Testing succeeded.
+
+Logout, and log back in to begin using your encrypted directory.
+```
+
+**Note:** 
+  * Get more info about creation from the man page
+  * Any data stored in the folder `Private` is only accessible by the secret user
+  * Now flow the regular docker workflow
+
+
+
+
