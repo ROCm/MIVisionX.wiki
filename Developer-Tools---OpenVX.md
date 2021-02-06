@@ -1,0 +1,20 @@
+# AMD OpenVX Developer Tools
+
+AMD OpenVX implementation is enabled with useful tools for developers to debug their OpenVX applications. The implementation supports several debug options `Turned ON` by different `ENVIRONMENT VARIABLES`. Below is a list of available features.
+
+## ENVIRONMENT VARIABLES Supported
+
+* ENABLE_DEBUG_MESSAGES
+* SHOW_DEBUG_HIERARCHICAL_LEVELS
+* ENABLE_LOCAL_DEBUG_MESSAGES
+* ENABLE_DEBUG_DUMP_CL_BUFFERS
+* AGO_BUFFER_MERGE_FLAGS
+* AGO_DEFAULT_TARGET
+* AGO_THREAD_CONFIG
+* VX_GRAPH_ATTRIBUTE_AMD_OPTIMIZER_FLAGS
+* AGO_OPENCL_PLATFORM
+* AGO_OPENCL_VERSION_CHECK
+* AGO_OPENCL_BUILD_OPTIONS
+* AGO_OPENCL_DEVICE_INFO
+* AGO_DUMP_GPU
+* AGO_DUMP_GRAPH
