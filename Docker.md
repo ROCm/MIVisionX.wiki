@@ -189,7 +189,7 @@ sudo usermod -aG sudo USERNAME
 ### Step 4: Log in as the new user
 
 ```
-su simon
+su USERNAME
 ```
 
 ### Step 5 - Install software to `Setup Your Encrypted Private Directory` with [ecryptfs-utils](https://help.ubuntu.com/community/EncryptedPrivateDirectory) & Create a `private directory`
@@ -230,7 +230,3 @@ Logout, and log back in to begin using your encrypted directory.
   * Get more info about creation from the man page
   * Any data stored in the folder `Private` is only accessible by the secret user
   * Now flow the regular docker workflow
-
-
-
-
