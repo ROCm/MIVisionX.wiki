@@ -10,6 +10,12 @@ MIVisionX toolkit is a set of comprehensive computer vision and machine intellig
 
 ## Help Topics
 
+### OpenVX Developer Tools
+
+* How can I **debug my OpenVX application failures**?
+
+  See [developer help tools for OpenVX](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/wiki/Developer-Tools:-OpenVX#amd-openvx-developer-tools) for detailed information
+
 ### MIVisionX for AMD mobile and embedded processors - APUs
 
 * How can I build **MIVisionX For AMD APUs** and run Computer Vision or ML Inference?
