@@ -6,11 +6,11 @@ AMD OpenVX implementation is enabled with useful tools for developers to debug t
 
 * **AGO_DEFAULT_TARGET** - set default target to be CPU or GPU `AGO_DEFAULT_TARGET=CPU/GPU`
 * **AGO_DUMP_GPU** - dump OpenCL kernel if environment variable `AGO_DUMP_GPU` is specified with dump file path prefix [output file name will be `$(AGO_DUMP_GPU)-<group>.cl`]
-* **AGO_DUMP_GRAPH** - user requested for graph dump `AGO_DUMP_GRAPH=1`
+* **AGO_DUMP_GRAPH** - user request for graph dump `AGO_DUMP_GRAPH=1`
 * **AGO_OPENCL_BUILD_OPTIONS** - override build options with environment variable [`-cl-std=CL1.2` : `-cl-std=CL2.0`]
 * **AGO_OPENCL_DEVICE_INFO** - override affinity device info
 * **AGO_OPENCL_PLATFORM** - opencl platform override variable
-* **AGO_OPENCL_VERSION_CHECK** - check for OpenCL 1.2 version: force OpenCL 1.2 if environment variable `AGO_OPENCL_VERSION_CHECK=1.2`
+* **AGO_OPENCL_VERSION_CHECK** - check for OpenCL version, force OpenCL 1.2 if environment variable `AGO_OPENCL_VERSION_CHECK=1.2`
 * **AGO_THREAD_CONFIG** - initialize thread config through environmental variable
 * **ENABLE_DEBUG_DUMP_CL_BUFFERS** - Set variable to 1 to dump OpenCL buffers
 * **ENABLE_DEBUG_MESSAGES** - 0:disable 1:enable [default:0]
