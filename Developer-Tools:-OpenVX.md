@@ -4,7 +4,7 @@ AMD OpenVX implementation is enabled with useful tools for developers to debug t
 
 ## ENVIRONMENT VARIABLES Supported
 
-* **AGO_DEFAULT_TARGET** - get default target `AGO_DEFAULT_TARGET=CPU/GPU`
+* **AGO_DEFAULT_TARGET** - set default target to be CPU or GPU `AGO_DEFAULT_TARGET=CPU/GPU`
 * **AGO_DUMP_GPU** - dump OpenCL kernel if environment variable `AGO_DUMP_GPU` is specified with dump file path prefix [output file name will be `$(AGO_DUMP_GPU)-<group>.cl`]
 * **AGO_DUMP_GRAPH** - user requested for graph dump `AGO_DUMP_GRAPH=1`
 * **AGO_OPENCL_BUILD_OPTIONS** - override build options with environment variable [`-cl-std=CL1.2` : `-cl-std=CL2.0`]
