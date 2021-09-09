@@ -1,6 +1,6 @@
-## 1. Fork your own copy of [MIVisionX](http://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX) to your account
+## 1. Fork your own copy of [MIVisionX](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX) to your account
 
-Public can access your repository from `http://github.com/USER-NAME/MIVisionX` where `USER-NAME` is your GitHub username.
+Public can access your repository from `https://github.com/USER-NAME/MIVisionX` where `USER-NAME` is your GitHub username.
 
 See [GitHub help](https://help.github.com/articles/fork-a-repo/) for more details.
 
@@ -12,10 +12,10 @@ Use Install instructions from the [MIVisionX](https://gpuopen-professionalcomput
 ### 2.2 Setup local copy of your personal repository
 
     % cd ~/work
-    % git clone http://github.com/USER-NAME/MIVisionX
+    % git clone https://github.com/USER-NAME/MIVisionX
     % cd MIVisionX
     % git branch -m master-personal
-    % git remote add AMD http://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX
+    % git remote add AMD https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX
     % git fetch --all
     % git checkout -b master --track AMD/master
     % git pull
@@ -65,7 +65,7 @@ Now, just build and unit test
     % git push
     ... this will push local commits into your personal repository on github ...
 
-### 3.4 Create a pull request to [GPUOpen-ProfessionalCompute-Libraries/MIVisionX](http://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX)
+### 3.4 Create a pull request to [GPUOpen-ProfessionalCompute-Libraries/MIVisionX](https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX)
  * select _base fork_ as **GPUOpen-ProfessionalCompute-Libraries/MIVisionX**
  * select _base branch_ as **master**
  * select _head fork_ as **USER-NAME/MIVisionX**
