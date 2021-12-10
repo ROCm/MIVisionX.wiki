@@ -82,4 +82,4 @@ brew info openssl
     + Monterey V-12.0.1
 * Homebrew V-3.3.7
 * CMake V-3.22.1
-* OpenCV V-3.4.X
+* OpenCV V-3.4.16
