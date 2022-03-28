@@ -79,8 +79,8 @@ brew info openssl
 ## Tested Configurations
 
 * macOS
-    + Monterey `V-macOS-12.2.1`
-* Homebrew `V-3.3.15`
-* CMake `V-3.22.2`
-* OpenCV `V-4.5.4`
-* OpenSSL `V-3.0.1`
+    + Monterey `V-macOS-12.3`
+* Homebrew `V-3.4.3`
+* CMake `V-3.22.3`
+* OpenCV `V-4.5.5`
+* OpenSSL `V-3.0.2`
