@@ -27,3 +27,7 @@ AMD OpenVX implementation is enabled with useful tools for developers to debug t
   AGO_GRAPH_OPTIMIZER_FLAGS_DEFAULT                 0x00000000 // default options
   ```
 * **AGO_BUFFER_MERGE_FLAGS** - list of virtual data (D) that need GPU buffers and mark if CPU access is not needed for virtual buffers
+
+### Comipler
+
+* **NOTE:** Check compiler options - `gcc -v --help 2> /dev/null | sed -n '/^ *-std=\([^<][^ ]\+\).*/ {s//\1/p}'`
