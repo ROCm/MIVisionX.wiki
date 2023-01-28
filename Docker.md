@@ -7,7 +7,7 @@
 
 [**READ MORE**](https://en.wikipedia.org/wiki/Docker_(software))
 
-## Docker Installation on Ubuntu `18.04` / `20.04`
+## Docker Installation on Ubuntu `20.04`
 
 ````
 sudo apt-get install curl
