@@ -9,7 +9,7 @@
   cat /etc/lsb-release && uname -a
   ```
 
-  + **CentOS**
+  + **CentOS** / **RedHat** / **SLES**
   ```
   cat /etc/os-release && uname -a
   ```
@@ -21,7 +21,7 @@
   cat /proc/cpuinfo && lspci  -v -s  $(lspci | grep ' VGA ' | cut -d" " -f 1)
   ```
 
-  + **CentOS**
+  + **CentOS** / **RedHat** / **SLES**
   ```
   cat /proc/cpuinfo && /sbin/lsmod | grep gpu
   ```
@@ -29,17 +29,19 @@
 ## Prerequisites
 
 * Linux distribution
-  + **Ubuntu** - `16.04` / `18.04` / `20.04`
+  + **Ubuntu** - `20.04` / `22.04`
   + **CentOS** - `7` / `8`
+  + **RedHat** - `8` / `9`
+  + **SLES** - `15-SP3`
 * Install [ROCm](https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation-Guide.html) 
 * CMake 2.8 or newer [download](http://cmake.org/download/)
-* ROCm CMake, MIOpenGEMM & MIOpen for `Neural Net Extensions` ([vx_nn](amd_openvx_extensions/amd_nn#openvx-neural-network-extension-library-vx_nn))
+* ROCm MIOpen for `Neural Net Extensions` ([vx_nn](amd_openvx_extensions/amd_nn#openvx-neural-network-extension-library-vx_nn))
 * Qt Creator for [Cloud Inference Client](apps/cloud_inference/client_app/README.md)
 * [Protobuf](https://github.com/google/protobuf) for inference generator & model compiler
   + install `libprotobuf-dev` and `protobuf-compiler` needed for vx_nn
-* [OpenCV 3.4](https://github.com/opencv/opencv/releases/tag/3.4.0)
+* [OpenCV 4.6](https://github.com/opencv/opencv/releases/tag/4.6.0)
   + Set `OpenCV_DIR` environment variable to `OpenCV/build` folder
-* [FFMPEG n4.0.4](https://github.com/FFmpeg/FFmpeg/releases/tag/n4.0.4) - Optional
+* [FFMPEG n4.4.2](https://github.com/FFmpeg/FFmpeg/releases/tag/n4.4.2) - Optional
   + FFMPEG is required for amd_media & mv_deploy modules
 * [RALI](rali#prerequisites) Prerequisites
 
@@ -53,11 +55,14 @@
   ``` 
   sudo apt-get install mivisionx
   ```
-* On `CentOS`
+* On `CentOS` / `RedHat`
   ``` 
   sudo yum install mivisionx
   ```
-
+* On `SLES`
+  ``` 
+  sudo zypper install mivisionx
+  ```
   **Note:**
   * `vx_winml` is not supported on `linux`
   * source code will not available with `apt-get` / `yum` install
@@ -80,15 +85,10 @@
   cd MIVisionX
   ```
 
-
   + Run Setup
   ``` 
   python MIVisionX-setup.py
   ```
-  **Note:** 
-    - use `--installer yum` for **CentOS**
-    - This script only needs to be executed **once**
-
 
   ``` 
   mkdir build
@@ -102,10 +102,10 @@
 ## Verify the Installation
 
 * The installer will copy 
-  + executables into `/opt/rocm/mivisionx/bin` 
-  + libraries into `/opt/rocm/mivisionx/lib`
-  + OpenVX and OpenVX module header files into `/opt/rocm/mivisionx/include`
-  + Apps, Samples, Documents, Model Compiler, and Toolkit are placed into `/opt/rocm/mivisionx`
+  + executables into `/opt/rocm/bin` 
+  + libraries into `/opt/rocm/lib`
+  + OpenVX and OpenVX module header files into `/opt/rocm/include/mivisionx`
+  + Apps, Samples, Documents, Model Compiler, and Toolkit are placed into `/opt/rocm/libexec/mivisionx`
 
 * Run the below sample to verify the installation
 
