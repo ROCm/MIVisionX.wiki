@@ -28,6 +28,13 @@ AMD OpenVX implementation is enabled with useful tools for developers to debug t
   ```
 * **AGO_BUFFER_MERGE_FLAGS** - list of virtual data (D) that need GPU buffers and mark if CPU access is not needed for virtual buffers
 
+### MIOpen Dump CMD
+```
+export MIOPEN_ENABLE_LOGGING=1
+export MIOPEN_ENABLE_LOGGING_CMD=1
+export MIOPEN_LOG_LEVEL=6
+```
+
 ### Comipler
 
 * **NOTE:** Check compiler options - `gcc -v --help 2> /dev/null | sed -n '/^ *-std=\([^<][^ ]\+\).*/ {s//\1/p}'`
