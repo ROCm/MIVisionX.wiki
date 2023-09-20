@@ -53,3 +53,4 @@ ctest -R TEST_NAME_TO_RUN
 ```
 ctest
 ```
+**NOTE:** Run tests with verbose option `ctest -VV`
