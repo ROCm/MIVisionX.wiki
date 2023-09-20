@@ -2,7 +2,7 @@
 
 ## Instructions for building MIVisionX with **OPENCL** GPU backend:
 
-* Clone MIVisionX git repository
+* clone MIVisionX git repository
 
   ```
   git clone https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX.git
