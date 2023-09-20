@@ -22,7 +22,7 @@ system_profiler SPDisplaysDataType && system_profiler SPHardwareDataType
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-* Install [CMake](https://cmake.org)
+* Install dependency 
 
 ```
 brew install cmake opencv openssl
@@ -68,11 +68,11 @@ runvx /opt/rocm/share/mivisionx/samples/gdf/canny.gdf
 ## Tested Configurations
 
 * macOS
-    + Ventura `13.2`
+    + Ventura `13.5.2`
 * Homebrew `3.6.20`
-* CMake `3.25.2`
-* OpenCV `4.7.0`
-* OpenSSL `3.0.7`
+* CMake `3.27.6`
+* OpenCV `4.8.0_6`
+* OpenSSL `3.1.2`
 
 ### Problems with Prerequisites
 
