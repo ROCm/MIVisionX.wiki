@@ -33,7 +33,7 @@ make test
 
 ## CTest Options
 
-Using below commands in the build directory
+Use below commands in the **MIVisionX build directory**
 
 ### List All Test Names
 
@@ -44,6 +44,12 @@ ctest -N
 ### Run Individual Tests
 
 ```
-test -R TEST_NAME_TO_RUN
+ctest -R TEST_NAME_TO_RUN
 ```
 **NOTE:** Run test with verbose option `ctest -R TEST_NAME_TO_RUN -VV`
+
+### Run All Tests
+
+```
+ctest
+```
