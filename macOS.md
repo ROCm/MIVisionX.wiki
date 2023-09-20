@@ -14,47 +14,67 @@ system_profiler SPSoftwareDataType && sw_vers && uname -a
 system_profiler SPDisplaysDataType && system_profiler SPHardwareDataType
 ```
 
+## Prerequisites
 
-## MIVisionX for macOS
-
-* **Step-1:** Install [Homebrew](https://brew.sh)
+* Install [Homebrew](https://brew.sh)
 
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-* **Step-2:** Install [CMake](https://cmake.org)
+* Install [CMake](https://cmake.org)
 
 ```
-brew install cmake
+brew install cmake opencv openssl
 ```
 
-* **Step-3:** Clone [MIVisionX](https://gpuopen-professionalcompute-libraries.github.io/MIVisionX/) repository
+## MIVisionX for macOS
+
+* Clone [MIVisionX](https://gpuopen-professionalcompute-libraries.github.io/MIVisionX/) repository
 
 ```
 git clone https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX.git
 ```
 
-* **Step-4:** Create a build directory
+* Create a build directory
 
 ```
 mkdir build && cd build
 ```
 
-* **Step-5:** CMake & Build MIVisionX
+* CMake, Build, & Install MIVisionX
 
 ```
 cmake ../MIVisionX
 make
+sudo make install
 ```
 
-## Prerequisites for MIVisionX with display
+* Test 
+```
+make test
+```
 
-* Install OpenCV
+## Verify Installation
+
+<p align="center"><img width="60%" src="https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/raw/master/samples/images/canny_image.PNG" /></p>
 
 ```
-brew install opencv
+export PATH=$PATH:/opt/rocm/bin
+export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/opt/rocm/lib
+runvx /opt/rocm/share/mivisionx/samples/gdf/canny.gdf
 ```
+
+## Tested Configurations
+
+* macOS
+    + Ventura `13.2`
+* Homebrew `3.6.20`
+* CMake `3.25.2`
+* OpenCV `4.7.0`
+* OpenSSL `3.0.7`
+
+### Problems with Prerequisites
 
 * Export OpenCV in your PATH - OpenCV Extension & RunVX Display
 
@@ -67,20 +87,3 @@ brew info opencv
 ```
 brew info openssl
 ```
-
-## Verify Installation
-
-<p align="center"><img width="60%" src="https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX/raw/master/samples/images/canny_image.PNG" /></p>
-
-```
-./bin/runvx ../MIVisionX/samples/gdf/canny.gdf
-```
-
-## Tested Configurations
-
-* macOS
-    + Ventura `13.2`
-* Homebrew `3.6.20`
-* CMake `3.25.2`
-* OpenCV `4.7.0`
-* OpenSSL `3.0.7`
