@@ -2,20 +2,27 @@
 
 ## Instructions for building MIVisionX with **OPENCL** GPU backend:
 
-    + run the setup script to install all the dependencies required by the **OPENCL** GPU backend:
-    ```
-    python MIVisionX-setup.py --reinstall ON --backend OCL
-    ```
+* Clone MIVisionX git repository
 
-    + run the below commands to build MIVisionX with the **OPENCL** GPU backend:
-    ```
-    mkdir build-ocl
-    cd build-ocl
-    cmake -DBACKEND=OPENCL ../
-    make -j8
-    sudo make install
-    ```
-  **Note:**
+  ```
+  git clone https://github.com/GPUOpen-ProfessionalCompute-Libraries/MIVisionX.git
+  ```
+
+* run the setup script to install all the dependencies required by the **OPENCL** GPU backend:
+  ```
+  cd MIVisionX
+  python MIVisionX-setup.py --reinstall ON --backend OCL
+  ```
+
+* run the below commands to build MIVisionX with the **OPENCL** GPU backend:
+  ```
+  mkdir build-ocl
+  cd build-ocl
+  cmake -DBACKEND=OPENCL ../
+  make -j8
+  sudo make install
+  ```
+**Note:**
   + MIVisionX cannot be installed for both GPU backends in the same default folder (i.e., /opt/rocm/)
   if an app interested in installing MIVisionX with both GPU backends, then add **-DCMAKE_INSTALL_PREFIX** in the cmake
   commands to install MIVisionX with OPENCL and HIP backends into two separate custom folders.
