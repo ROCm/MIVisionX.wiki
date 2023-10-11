@@ -38,3 +38,9 @@ export MIOPEN_LOG_LEVEL=6
 ### Comipler
 
 * **NOTE:** Check compiler options - `gcc -v --help 2> /dev/null | sed -n '/^ *-std=\([^<][^ ]\+\).*/ {s//\1/p}'`
+
+### FFMPEG Video Convertor - H264 to H265
+```
+ffmpeg -i data/videos/AMD_driving_virtual_20.mp4 -c:v libx265 -vtag hvc1 data/videos/AMD_driving_virtual_20-H265.mp4 
+
+```
