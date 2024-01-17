@@ -68,7 +68,8 @@ runvx /opt/rocm/share/mivisionx/samples/gdf/canny.gdf
 ## Tested Configurations
 
 * macOS
-    + Ventura `13.5.2`
+    + Ventura `13`
+    + Sonoma `14`
 * Homebrew `3.6.20`
 * CMake `3.27.6`
 * OpenCV `4.8.0_6`
