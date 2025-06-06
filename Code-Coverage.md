@@ -14,7 +14,7 @@ cd ../
 
 ## Dump coverage data
 ```
-mkdir code_coverage && code_coverage
+mkdir code_coverage && cd code_coverage
 export LLVM_PROFILE_FILE="$(pwd)/rawdata/library-%p.profraw"
 cd ../
 ```
