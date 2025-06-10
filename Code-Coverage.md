@@ -65,3 +65,4 @@ cd ~/
 > * RHEL - `/opt/amdgpu/lib64/llvm-20.1/bin/llvm-cov`
 > * Ubuntu - `/opt/amdgpu/lib/x86_64-linux-gnu/llvm-20.1/bin`
 > * Generate HTML - `genhtml coverage.info -o coverage-report`
+> * Check git commit - `(printf "commit %s\0" $(git cat-file commit HEAD | wc -c); git cat-file commit HEAD) | sha1sum)`
