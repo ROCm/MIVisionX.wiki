@@ -66,3 +66,4 @@ cd ~/
 > * Ubuntu - `/opt/amdgpu/lib/x86_64-linux-gnu/llvm-20.1/bin`
 > * Generate HTML - `genhtml coverage.info -o coverage-report`
 > * Check git commit - `(printf "commit %s\0" $(git cat-file commit HEAD | wc -c); git cat-file commit HEAD) | sha1sum)`
+> * macOS - `cmake -DOPENVX_INCLUDES=/opt/rocm/include/mivisionx -DOPENVX_LIBRARIES=/opt/rocm/lib/libopenvx.dylib\;/opt/rocm/lib/libvxu.dylib -DOPENVX_CONFORMANCE_VISION=ON -DCMAKE_POLICY_VERSION_MINIMUM=3.5 ../OpenVX-cts`
