@@ -35,6 +35,9 @@ export MIOPEN_ENABLE_LOGGING_CMD=1
 export MIOPEN_LOG_LEVEL=6
 ```
 
+### HIP
+Use `export AMD_LOG_LEVEL=7` to dump HIP program flow
+
 ### Comipler
 
 * **NOTE:** Check compiler options - `gcc -v --help 2> /dev/null | sed -n '/^ *-std=\([^<][^ ]\+\).*/ {s//\1/p}'`
